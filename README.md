@@ -1,3 +1,5 @@
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=kz370&label=Profile%20views&color=0e75b6&style=flat" alt="kz370" /> </p>
+<hr>
 <h1 align="center">Hi 👋, I'm Khaled Zaki Zaki Morsi</h1>
 <h3 align="center">🚀 A Full-Stack Developer from Egypt with 3+ years of experience 🇪🇬</h3>
 
